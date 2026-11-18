@@ -1,0 +1,126 @@
+material,material_name,city_slug,city,state,life_low_years,life_high_years,life_low_years_sealed,life_high_years_sealed,condition,main_threat,national_typical_life,page
+cedar-deck,Cedar deck,seattle-wa,Seattle,WA,15,19,20,26,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/seattle-wa/
+cedar-deck,Cedar deck,portland-or,Portland,OR,15,19,20,25,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/portland-or/
+cedar-deck,Cedar deck,san-francisco-ca,San Francisco,CA,17,22,23,30,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/san-francisco-ca/
+cedar-deck,Cedar deck,los-angeles-ca,Los Angeles,CA,18,24,25,32,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/los-angeles-ca/
+cedar-deck,Cedar deck,san-diego-ca,San Diego,CA,18,24,25,32,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/san-diego-ca/
+cedar-deck,Cedar deck,phoenix-az,Phoenix,AZ,18,24,25,32,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/phoenix-az/
+cedar-deck,Cedar deck,las-vegas-nv,Las Vegas,NV,19,25,26,33,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/las-vegas-nv/
+cedar-deck,Cedar deck,albuquerque-nm,Albuquerque,NM,16,20,21,27,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/albuquerque-nm/
+cedar-deck,Cedar deck,denver-co,Denver,CO,14,19,19,25,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/cedar-deck/denver-co/
+cedar-deck,Cedar deck,salt-lake-city-ut,Salt Lake City,UT,16,21,22,28,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/cedar-deck/salt-lake-city-ut/
+cedar-deck,Cedar deck,dallas-tx,Dallas,TX,15,19,20,26,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/dallas-tx/
+cedar-deck,Cedar deck,austin-tx,Austin,TX,14,19,19,25,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/cedar-deck/austin-tx/
+cedar-deck,Cedar deck,houston-tx,Houston,TX,12,15,16,20,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/houston-tx/
+cedar-deck,Cedar deck,new-orleans-la,New Orleans,LA,10,13,14,18,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/new-orleans-la/
+cedar-deck,Cedar deck,mobile-al,Mobile,AL,9,12,12,16,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/mobile-al/
+cedar-deck,Cedar deck,miami-fl,Miami,FL,9,12,12,16,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/miami-fl/
+cedar-deck,Cedar deck,tampa-fl,Tampa,FL,10,13,13,17,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/tampa-fl/
+cedar-deck,Cedar deck,atlanta-ga,Atlanta,GA,12,15,16,20,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/atlanta-ga/
+cedar-deck,Cedar deck,charleston-sc,Charleston,SC,13,16,17,22,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/charleston-sc/
+cedar-deck,Cedar deck,nashville-tn,Nashville,TN,12,16,17,22,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/nashville-tn/
+cedar-deck,Cedar deck,chicago-il,Chicago,IL,14,18,19,24,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/chicago-il/
+cedar-deck,Cedar deck,minneapolis-mn,Minneapolis,MN,15,19,20,26,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/cedar-deck/minneapolis-mn/
+cedar-deck,Cedar deck,buffalo-ny,Buffalo,NY,14,18,19,25,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/cedar-deck/buffalo-ny/
+cedar-deck,Cedar deck,new-york-ny,New York,NY,14,18,19,24,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/cedar-deck/new-york-ny/
+cedar-deck,Cedar deck,boston-ma,Boston,MA,15,19,20,26,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/cedar-deck/boston-ma/
+pressure-treated-deck,Pressure-treated deck,seattle-wa,Seattle,WA,12,15,16,21,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/seattle-wa/
+pressure-treated-deck,Pressure-treated deck,portland-or,Portland,OR,11,15,15,20,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/portland-or/
+pressure-treated-deck,Pressure-treated deck,san-francisco-ca,San Francisco,CA,12,15,16,21,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/san-francisco-ca/
+pressure-treated-deck,Pressure-treated deck,los-angeles-ca,Los Angeles,CA,12,15,16,20,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/los-angeles-ca/
+pressure-treated-deck,Pressure-treated deck,san-diego-ca,San Diego,CA,12,15,16,21,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/san-diego-ca/
+pressure-treated-deck,Pressure-treated deck,phoenix-az,Phoenix,AZ,11,15,15,20,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/phoenix-az/
+pressure-treated-deck,Pressure-treated deck,las-vegas-nv,Las Vegas,NV,12,15,16,20,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/las-vegas-nv/
+pressure-treated-deck,Pressure-treated deck,albuquerque-nm,Albuquerque,NM,9,12,12,16,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/albuquerque-nm/
+pressure-treated-deck,Pressure-treated deck,denver-co,Denver,CO,9,11,12,15,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/denver-co/
+pressure-treated-deck,Pressure-treated deck,salt-lake-city-ut,Salt Lake City,UT,10,13,14,18,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/salt-lake-city-ut/
+pressure-treated-deck,Pressure-treated deck,dallas-tx,Dallas,TX,11,14,14,18,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/dallas-tx/
+pressure-treated-deck,Pressure-treated deck,austin-tx,Austin,TX,10,13,14,18,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/austin-tx/
+pressure-treated-deck,Pressure-treated deck,houston-tx,Houston,TX,10,13,13,17,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/houston-tx/
+pressure-treated-deck,Pressure-treated deck,new-orleans-la,New Orleans,LA,9,12,12,16,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/new-orleans-la/
+pressure-treated-deck,Pressure-treated deck,mobile-al,Mobile,AL,9,11,12,15,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/mobile-al/
+pressure-treated-deck,Pressure-treated deck,miami-fl,Miami,FL,9,11,11,15,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/miami-fl/
+pressure-treated-deck,Pressure-treated deck,tampa-fl,Tampa,FL,9,11,12,15,unsealed,Sun & UV,10–15 yrs,https://howitweathers.com/pressure-treated-deck/tampa-fl/
+pressure-treated-deck,Pressure-treated deck,atlanta-ga,Atlanta,GA,9,12,12,16,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/atlanta-ga/
+pressure-treated-deck,Pressure-treated deck,charleston-sc,Charleston,SC,10,13,14,18,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/charleston-sc/
+pressure-treated-deck,Pressure-treated deck,nashville-tn,Nashville,TN,10,13,13,17,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/nashville-tn/
+pressure-treated-deck,Pressure-treated deck,chicago-il,Chicago,IL,11,14,14,18,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/chicago-il/
+pressure-treated-deck,Pressure-treated deck,minneapolis-mn,Minneapolis,MN,11,14,14,19,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/minneapolis-mn/
+pressure-treated-deck,Pressure-treated deck,buffalo-ny,Buffalo,NY,11,14,14,19,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/buffalo-ny/
+pressure-treated-deck,Pressure-treated deck,new-york-ny,New York,NY,11,14,14,19,unsealed,Moisture & decay,10–15 yrs,https://howitweathers.com/pressure-treated-deck/new-york-ny/
+pressure-treated-deck,Pressure-treated deck,boston-ma,Boston,MA,11,14,15,19,unsealed,Freeze–thaw,10–15 yrs,https://howitweathers.com/pressure-treated-deck/boston-ma/
+composite-deck,Composite deck,seattle-wa,Seattle,WA,25,33,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/seattle-wa/
+composite-deck,Composite deck,portland-or,Portland,OR,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/portland-or/
+composite-deck,Composite deck,san-francisco-ca,San Francisco,CA,24,31,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/san-francisco-ca/
+composite-deck,Composite deck,los-angeles-ca,Los Angeles,CA,23,30,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/los-angeles-ca/
+composite-deck,Composite deck,san-diego-ca,San Diego,CA,24,31,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/san-diego-ca/
+composite-deck,Composite deck,phoenix-az,Phoenix,AZ,22,28,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/phoenix-az/
+composite-deck,Composite deck,las-vegas-nv,Las Vegas,NV,22,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/las-vegas-nv/
+composite-deck,Composite deck,albuquerque-nm,Albuquerque,NM,22,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/albuquerque-nm/
+composite-deck,Composite deck,denver-co,Denver,CO,23,30,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/denver-co/
+composite-deck,Composite deck,salt-lake-city-ut,Salt Lake City,UT,23,30,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/salt-lake-city-ut/
+composite-deck,Composite deck,dallas-tx,Dallas,TX,23,30,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/dallas-tx/
+composite-deck,Composite deck,austin-tx,Austin,TX,22,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/austin-tx/
+composite-deck,Composite deck,houston-tx,Houston,TX,23,30,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/houston-tx/
+composite-deck,Composite deck,new-orleans-la,New Orleans,LA,23,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/new-orleans-la/
+composite-deck,Composite deck,mobile-al,Mobile,AL,23,30,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/mobile-al/
+composite-deck,Composite deck,miami-fl,Miami,FL,22,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/miami-fl/
+composite-deck,Composite deck,tampa-fl,Tampa,FL,22,29,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/tampa-fl/
+composite-deck,Composite deck,atlanta-ga,Atlanta,GA,24,31,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/atlanta-ga/
+composite-deck,Composite deck,charleston-sc,Charleston,SC,24,31,,,washed yearly,Sun & UV,25–30 yrs,https://howitweathers.com/composite-deck/charleston-sc/
+composite-deck,Composite deck,nashville-tn,Nashville,TN,24,31,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/nashville-tn/
+composite-deck,Composite deck,chicago-il,Chicago,IL,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/chicago-il/
+composite-deck,Composite deck,minneapolis-mn,Minneapolis,MN,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/minneapolis-mn/
+composite-deck,Composite deck,buffalo-ny,Buffalo,NY,25,33,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/buffalo-ny/
+composite-deck,Composite deck,new-york-ny,New York,NY,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/new-york-ny/
+composite-deck,Composite deck,boston-ma,Boston,MA,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/boston-ma/
+wood-fence,Wood fence,seattle-wa,Seattle,WA,14,18,18,23,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/seattle-wa/
+wood-fence,Wood fence,portland-or,Portland,OR,13,17,17,23,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/portland-or/
+wood-fence,Wood fence,san-francisco-ca,San Francisco,CA,15,20,20,26,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/san-francisco-ca/
+wood-fence,Wood fence,los-angeles-ca,Los Angeles,CA,16,21,21,27,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/los-angeles-ca/
+wood-fence,Wood fence,san-diego-ca,San Diego,CA,16,21,21,27,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/san-diego-ca/
+wood-fence,Wood fence,phoenix-az,Phoenix,AZ,16,21,21,27,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/phoenix-az/
+wood-fence,Wood fence,las-vegas-nv,Las Vegas,NV,17,21,21,28,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/las-vegas-nv/
+wood-fence,Wood fence,albuquerque-nm,Albuquerque,NM,14,18,18,23,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/albuquerque-nm/
+wood-fence,Wood fence,denver-co,Denver,CO,13,17,17,22,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/wood-fence/denver-co/
+wood-fence,Wood fence,salt-lake-city-ut,Salt Lake City,UT,14,18,18,24,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/wood-fence/salt-lake-city-ut/
+wood-fence,Wood fence,dallas-tx,Dallas,TX,14,18,18,23,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/dallas-tx/
+wood-fence,Wood fence,austin-tx,Austin,TX,13,17,17,22,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/austin-tx/
+wood-fence,Wood fence,houston-tx,Houston,TX,12,15,15,20,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/houston-tx/
+wood-fence,Wood fence,new-orleans-la,New Orleans,LA,11,14,14,18,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/new-orleans-la/
+wood-fence,Wood fence,mobile-al,Mobile,AL,10,13,13,17,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/mobile-al/
+wood-fence,Wood fence,miami-fl,Miami,FL,10,13,13,17,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/miami-fl/
+wood-fence,Wood fence,tampa-fl,Tampa,FL,10,13,13,17,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/tampa-fl/
+wood-fence,Wood fence,atlanta-ga,Atlanta,GA,11,15,15,19,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/atlanta-ga/
+wood-fence,Wood fence,charleston-sc,Charleston,SC,12,16,16,21,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/charleston-sc/
+wood-fence,Wood fence,nashville-tn,Nashville,TN,12,15,15,20,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/nashville-tn/
+wood-fence,Wood fence,chicago-il,Chicago,IL,13,17,17,22,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/chicago-il/
+wood-fence,Wood fence,minneapolis-mn,Minneapolis,MN,13,17,17,22,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/wood-fence/minneapolis-mn/
+wood-fence,Wood fence,buffalo-ny,Buffalo,NY,13,17,17,22,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/wood-fence/buffalo-ny/
+wood-fence,Wood fence,new-york-ny,New York,NY,13,17,17,22,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/new-york-ny/
+wood-fence,Wood fence,boston-ma,Boston,MA,13,17,17,22,untreated,Freeze–thaw,15–20 yrs,https://howitweathers.com/wood-fence/boston-ma/
+vinyl-fence,Vinyl fence,seattle-wa,Seattle,WA,25,32,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/seattle-wa/
+vinyl-fence,Vinyl fence,portland-or,Portland,OR,24,31,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/portland-or/
+vinyl-fence,Vinyl fence,san-francisco-ca,San Francisco,CA,24,31,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/san-francisco-ca/
+vinyl-fence,Vinyl fence,los-angeles-ca,Los Angeles,CA,22,29,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/los-angeles-ca/
+vinyl-fence,Vinyl fence,san-diego-ca,San Diego,CA,23,30,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/san-diego-ca/
+vinyl-fence,Vinyl fence,phoenix-az,Phoenix,AZ,21,27,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/phoenix-az/
+vinyl-fence,Vinyl fence,las-vegas-nv,Las Vegas,NV,21,27,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/las-vegas-nv/
+vinyl-fence,Vinyl fence,albuquerque-nm,Albuquerque,NM,20,25,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/albuquerque-nm/
+vinyl-fence,Vinyl fence,denver-co,Denver,CO,20,26,,,washed yearly,Freeze–thaw,20–30 yrs,https://howitweathers.com/vinyl-fence/denver-co/
+vinyl-fence,Vinyl fence,salt-lake-city-ut,Salt Lake City,UT,21,27,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/salt-lake-city-ut/
+vinyl-fence,Vinyl fence,dallas-tx,Dallas,TX,22,28,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/dallas-tx/
+vinyl-fence,Vinyl fence,austin-tx,Austin,TX,22,28,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/austin-tx/
+vinyl-fence,Vinyl fence,houston-tx,Houston,TX,22,29,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/houston-tx/
+vinyl-fence,Vinyl fence,new-orleans-la,New Orleans,LA,22,29,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/new-orleans-la/
+vinyl-fence,Vinyl fence,mobile-al,Mobile,AL,22,29,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/mobile-al/
+vinyl-fence,Vinyl fence,miami-fl,Miami,FL,22,28,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/miami-fl/
+vinyl-fence,Vinyl fence,tampa-fl,Tampa,FL,22,28,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/tampa-fl/
+vinyl-fence,Vinyl fence,atlanta-ga,Atlanta,GA,22,28,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/atlanta-ga/
+vinyl-fence,Vinyl fence,charleston-sc,Charleston,SC,23,30,,,washed yearly,Sun & UV,20–30 yrs,https://howitweathers.com/vinyl-fence/charleston-sc/
+vinyl-fence,Vinyl fence,nashville-tn,Nashville,TN,22,29,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/nashville-tn/
+vinyl-fence,Vinyl fence,chicago-il,Chicago,IL,23,30,,,washed yearly,Freeze–thaw,20–30 yrs,https://howitweathers.com/vinyl-fence/chicago-il/
+vinyl-fence,Vinyl fence,minneapolis-mn,Minneapolis,MN,23,30,,,washed yearly,Freeze–thaw,20–30 yrs,https://howitweathers.com/vinyl-fence/minneapolis-mn/
+vinyl-fence,Vinyl fence,buffalo-ny,Buffalo,NY,23,30,,,washed yearly,Freeze–thaw,20–30 yrs,https://howitweathers.com/vinyl-fence/buffalo-ny/
+vinyl-fence,Vinyl fence,new-york-ny,New York,NY,23,30,,,washed yearly,Moisture & decay,20–30 yrs,https://howitweathers.com/vinyl-fence/new-york-ny/
+vinyl-fence,Vinyl fence,boston-ma,Boston,MA,23,30,,,washed yearly,Freeze–thaw,20–30 yrs,https://howitweathers.com/vinyl-fence/boston-ma/
