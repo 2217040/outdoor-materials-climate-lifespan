@@ -174,3 +174,78 @@ metal-roof,Metal roof,minneapolis-mn,Minneapolis,MN,51,66,,,as installed,Moistur
 metal-roof,Metal roof,buffalo-ny,Buffalo,NY,51,66,,,as installed,Moisture & decay,40–70 yrs,https://howitweathers.com/metal-roof/buffalo-ny/
 metal-roof,Metal roof,new-york-ny,New York,NY,45,58,,,as installed,Salt air,40–70 yrs,https://howitweathers.com/metal-roof/new-york-ny/
 metal-roof,Metal roof,boston-ma,Boston,MA,40,52,,,as installed,Salt air,40–70 yrs,https://howitweathers.com/metal-roof/boston-ma/
+vinyl-siding,Vinyl siding,seattle-wa,Seattle,WA,31,40,,,washed yearly,Moisture & decay,20–40 yrs,https://howitweathers.com/vinyl-siding/seattle-wa/
+vinyl-siding,Vinyl siding,portland-or,Portland,OR,30,38,,,washed yearly,Moisture & decay,20–40 yrs,https://howitweathers.com/vinyl-siding/portland-or/
+vinyl-siding,Vinyl siding,san-francisco-ca,San Francisco,CA,29,37,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/san-francisco-ca/
+vinyl-siding,Vinyl siding,los-angeles-ca,Los Angeles,CA,26,34,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/los-angeles-ca/
+vinyl-siding,Vinyl siding,san-diego-ca,San Diego,CA,28,36,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/san-diego-ca/
+vinyl-siding,Vinyl siding,phoenix-az,Phoenix,AZ,23,30,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/phoenix-az/
+vinyl-siding,Vinyl siding,las-vegas-nv,Las Vegas,NV,23,30,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/las-vegas-nv/
+vinyl-siding,Vinyl siding,albuquerque-nm,Albuquerque,NM,23,29,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/albuquerque-nm/
+vinyl-siding,Vinyl siding,denver-co,Denver,CO,24,31,,,washed yearly,Freeze–thaw,20–40 yrs,https://howitweathers.com/vinyl-siding/denver-co/
+vinyl-siding,Vinyl siding,salt-lake-city-ut,Salt Lake City,UT,24,31,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/salt-lake-city-ut/
+vinyl-siding,Vinyl siding,dallas-tx,Dallas,TX,25,32,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/dallas-tx/
+vinyl-siding,Vinyl siding,austin-tx,Austin,TX,24,31,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/austin-tx/
+vinyl-siding,Vinyl siding,houston-tx,Houston,TX,25,33,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/houston-tx/
+vinyl-siding,Vinyl siding,new-orleans-la,New Orleans,LA,25,32,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/new-orleans-la/
+vinyl-siding,Vinyl siding,mobile-al,Mobile,AL,26,33,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/mobile-al/
+vinyl-siding,Vinyl siding,miami-fl,Miami,FL,25,32,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/miami-fl/
+vinyl-siding,Vinyl siding,tampa-fl,Tampa,FL,25,32,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/tampa-fl/
+vinyl-siding,Vinyl siding,atlanta-ga,Atlanta,GA,26,34,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/atlanta-ga/
+vinyl-siding,Vinyl siding,charleston-sc,Charleston,SC,28,36,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/charleston-sc/
+vinyl-siding,Vinyl siding,nashville-tn,Nashville,TN,26,34,,,washed yearly,Sun & UV,20–40 yrs,https://howitweathers.com/vinyl-siding/nashville-tn/
+vinyl-siding,Vinyl siding,chicago-il,Chicago,IL,28,37,,,washed yearly,Freeze–thaw,20–40 yrs,https://howitweathers.com/vinyl-siding/chicago-il/
+vinyl-siding,Vinyl siding,minneapolis-mn,Minneapolis,MN,28,37,,,washed yearly,Freeze–thaw,20–40 yrs,https://howitweathers.com/vinyl-siding/minneapolis-mn/
+vinyl-siding,Vinyl siding,buffalo-ny,Buffalo,NY,29,37,,,washed yearly,Freeze–thaw,20–40 yrs,https://howitweathers.com/vinyl-siding/buffalo-ny/
+vinyl-siding,Vinyl siding,new-york-ny,New York,NY,29,37,,,washed yearly,Moisture & decay,20–40 yrs,https://howitweathers.com/vinyl-siding/new-york-ny/
+vinyl-siding,Vinyl siding,boston-ma,Boston,MA,29,37,,,washed yearly,Freeze–thaw,20–40 yrs,https://howitweathers.com/vinyl-siding/boston-ma/
+fiber-cement-siding,Fiber cement siding,seattle-wa,Seattle,WA,40,52,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/seattle-wa/
+fiber-cement-siding,Fiber cement siding,portland-or,Portland,OR,40,51,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/portland-or/
+fiber-cement-siding,Fiber cement siding,san-francisco-ca,San Francisco,CA,40,52,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/san-francisco-ca/
+fiber-cement-siding,Fiber cement siding,los-angeles-ca,Los Angeles,CA,39,51,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/los-angeles-ca/
+fiber-cement-siding,Fiber cement siding,san-diego-ca,San Diego,CA,40,52,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/san-diego-ca/
+fiber-cement-siding,Fiber cement siding,phoenix-az,Phoenix,AZ,39,50,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/phoenix-az/
+fiber-cement-siding,Fiber cement siding,las-vegas-nv,Las Vegas,NV,39,51,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/las-vegas-nv/
+fiber-cement-siding,Fiber cement siding,albuquerque-nm,Albuquerque,NM,36,47,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/albuquerque-nm/
+fiber-cement-siding,Fiber cement siding,denver-co,Denver,CO,35,46,,,original paint,Freeze–thaw,30–50 yrs,https://howitweathers.com/fiber-cement-siding/denver-co/
+fiber-cement-siding,Fiber cement siding,salt-lake-city-ut,Salt Lake City,UT,37,48,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/salt-lake-city-ut/
+fiber-cement-siding,Fiber cement siding,dallas-tx,Dallas,TX,39,50,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/dallas-tx/
+fiber-cement-siding,Fiber cement siding,austin-tx,Austin,TX,38,50,,,original paint,Sun & UV,30–50 yrs,https://howitweathers.com/fiber-cement-siding/austin-tx/
+fiber-cement-siding,Fiber cement siding,houston-tx,Houston,TX,38,49,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/houston-tx/
+fiber-cement-siding,Fiber cement siding,new-orleans-la,New Orleans,LA,38,49,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/new-orleans-la/
+fiber-cement-siding,Fiber cement siding,mobile-al,Mobile,AL,37,48,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/mobile-al/
+fiber-cement-siding,Fiber cement siding,miami-fl,Miami,FL,37,48,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/miami-fl/
+fiber-cement-siding,Fiber cement siding,tampa-fl,Tampa,FL,37,48,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/tampa-fl/
+fiber-cement-siding,Fiber cement siding,atlanta-ga,Atlanta,GA,36,47,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/atlanta-ga/
+fiber-cement-siding,Fiber cement siding,charleston-sc,Charleston,SC,38,50,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/charleston-sc/
+fiber-cement-siding,Fiber cement siding,nashville-tn,Nashville,TN,37,48,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/nashville-tn/
+fiber-cement-siding,Fiber cement siding,chicago-il,Chicago,IL,38,49,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/chicago-il/
+fiber-cement-siding,Fiber cement siding,minneapolis-mn,Minneapolis,MN,38,49,,,original paint,Freeze–thaw,30–50 yrs,https://howitweathers.com/fiber-cement-siding/minneapolis-mn/
+fiber-cement-siding,Fiber cement siding,buffalo-ny,Buffalo,NY,38,49,,,original paint,Freeze–thaw,30–50 yrs,https://howitweathers.com/fiber-cement-siding/buffalo-ny/
+fiber-cement-siding,Fiber cement siding,new-york-ny,New York,NY,38,50,,,original paint,Moisture & decay,30–50 yrs,https://howitweathers.com/fiber-cement-siding/new-york-ny/
+fiber-cement-siding,Fiber cement siding,boston-ma,Boston,MA,38,50,,,original paint,Freeze–thaw,30–50 yrs,https://howitweathers.com/fiber-cement-siding/boston-ma/
+cedar-siding,Cedar siding,seattle-wa,Seattle,WA,21,27,28,36,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/seattle-wa/
+cedar-siding,Cedar siding,portland-or,Portland,OR,20,26,27,35,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/portland-or/
+cedar-siding,Cedar siding,san-francisco-ca,San Francisco,CA,22,28,29,38,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/san-francisco-ca/
+cedar-siding,Cedar siding,los-angeles-ca,Los Angeles,CA,22,29,30,39,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/los-angeles-ca/
+cedar-siding,Cedar siding,san-diego-ca,San Diego,CA,22,29,30,39,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/san-diego-ca/
+cedar-siding,Cedar siding,phoenix-az,Phoenix,AZ,22,29,30,39,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/phoenix-az/
+cedar-siding,Cedar siding,las-vegas-nv,Las Vegas,NV,23,29,30,39,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/las-vegas-nv/
+cedar-siding,Cedar siding,albuquerque-nm,Albuquerque,NM,20,26,27,35,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/albuquerque-nm/
+cedar-siding,Cedar siding,denver-co,Denver,CO,19,25,26,34,unstained,Freeze–thaw,20–40 yrs,https://howitweathers.com/cedar-siding/denver-co/
+cedar-siding,Cedar siding,salt-lake-city-ut,Salt Lake City,UT,21,27,28,36,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/salt-lake-city-ut/
+cedar-siding,Cedar siding,dallas-tx,Dallas,TX,20,26,27,35,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/dallas-tx/
+cedar-siding,Cedar siding,austin-tx,Austin,TX,20,26,27,35,unstained,Sun & UV,20–40 yrs,https://howitweathers.com/cedar-siding/austin-tx/
+cedar-siding,Cedar siding,houston-tx,Houston,TX,18,24,25,32,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/houston-tx/
+cedar-siding,Cedar siding,new-orleans-la,New Orleans,LA,17,23,24,31,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/new-orleans-la/
+cedar-siding,Cedar siding,mobile-al,Mobile,AL,17,22,23,29,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/mobile-al/
+cedar-siding,Cedar siding,miami-fl,Miami,FL,17,22,23,29,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/miami-fl/
+cedar-siding,Cedar siding,tampa-fl,Tampa,FL,17,22,23,30,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/tampa-fl/
+cedar-siding,Cedar siding,atlanta-ga,Atlanta,GA,18,24,25,32,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/atlanta-ga/
+cedar-siding,Cedar siding,charleston-sc,Charleston,SC,19,25,26,33,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/charleston-sc/
+cedar-siding,Cedar siding,nashville-tn,Nashville,TN,19,24,25,33,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/nashville-tn/
+cedar-siding,Cedar siding,chicago-il,Chicago,IL,20,25,27,34,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/chicago-il/
+cedar-siding,Cedar siding,minneapolis-mn,Minneapolis,MN,20,26,27,35,unstained,Freeze–thaw,20–40 yrs,https://howitweathers.com/cedar-siding/minneapolis-mn/
+cedar-siding,Cedar siding,buffalo-ny,Buffalo,NY,20,26,27,35,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/buffalo-ny/
+cedar-siding,Cedar siding,new-york-ny,New York,NY,20,25,27,34,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/new-york-ny/
+cedar-siding,Cedar siding,boston-ma,Boston,MA,20,26,27,35,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/boston-ma/
