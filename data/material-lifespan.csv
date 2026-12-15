@@ -74,6 +74,31 @@ composite-deck,Composite deck,minneapolis-mn,Minneapolis,MN,25,32,,,washed yearl
 composite-deck,Composite deck,buffalo-ny,Buffalo,NY,25,33,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/buffalo-ny/
 composite-deck,Composite deck,new-york-ny,New York,NY,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/new-york-ny/
 composite-deck,Composite deck,boston-ma,Boston,MA,25,32,,,washed yearly,Moisture & decay,25–30 yrs,https://howitweathers.com/composite-deck/boston-ma/
+pvc-deck,PVC deck,seattle-wa,Seattle,WA,34,44,,,washed yearly,Moisture & decay,30–50 yrs,https://howitweathers.com/pvc-deck/seattle-wa/
+pvc-deck,PVC deck,portland-or,Portland,OR,34,44,,,washed yearly,Moisture & decay,30–50 yrs,https://howitweathers.com/pvc-deck/portland-or/
+pvc-deck,PVC deck,san-francisco-ca,San Francisco,CA,33,43,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/san-francisco-ca/
+pvc-deck,PVC deck,los-angeles-ca,Los Angeles,CA,31,40,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/los-angeles-ca/
+pvc-deck,PVC deck,san-diego-ca,San Diego,CA,32,42,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/san-diego-ca/
+pvc-deck,PVC deck,phoenix-az,Phoenix,AZ,28,36,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/phoenix-az/
+pvc-deck,PVC deck,las-vegas-nv,Las Vegas,NV,28,37,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/las-vegas-nv/
+pvc-deck,PVC deck,albuquerque-nm,Albuquerque,NM,29,37,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/albuquerque-nm/
+pvc-deck,PVC deck,denver-co,Denver,CO,30,39,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/denver-co/
+pvc-deck,PVC deck,salt-lake-city-ut,Salt Lake City,UT,30,39,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/salt-lake-city-ut/
+pvc-deck,PVC deck,dallas-tx,Dallas,TX,29,38,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/dallas-tx/
+pvc-deck,PVC deck,austin-tx,Austin,TX,29,37,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/austin-tx/
+pvc-deck,PVC deck,houston-tx,Houston,TX,30,39,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/houston-tx/
+pvc-deck,PVC deck,new-orleans-la,New Orleans,LA,30,38,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/new-orleans-la/
+pvc-deck,PVC deck,mobile-al,Mobile,AL,30,39,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/mobile-al/
+pvc-deck,PVC deck,miami-fl,Miami,FL,29,38,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/miami-fl/
+pvc-deck,PVC deck,tampa-fl,Tampa,FL,29,38,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/tampa-fl/
+pvc-deck,PVC deck,atlanta-ga,Atlanta,GA,31,40,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/atlanta-ga/
+pvc-deck,PVC deck,charleston-sc,Charleston,SC,32,41,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/charleston-sc/
+pvc-deck,PVC deck,nashville-tn,Nashville,TN,31,40,,,washed yearly,Sun & UV,30–50 yrs,https://howitweathers.com/pvc-deck/nashville-tn/
+pvc-deck,PVC deck,chicago-il,Chicago,IL,33,42,,,washed yearly,Moisture & decay,30–50 yrs,https://howitweathers.com/pvc-deck/chicago-il/
+pvc-deck,PVC deck,minneapolis-mn,Minneapolis,MN,33,43,,,washed yearly,Freeze–thaw,30–50 yrs,https://howitweathers.com/pvc-deck/minneapolis-mn/
+pvc-deck,PVC deck,buffalo-ny,Buffalo,NY,33,43,,,washed yearly,Freeze–thaw,30–50 yrs,https://howitweathers.com/pvc-deck/buffalo-ny/
+pvc-deck,PVC deck,new-york-ny,New York,NY,33,43,,,washed yearly,Moisture & decay,30–50 yrs,https://howitweathers.com/pvc-deck/new-york-ny/
+pvc-deck,PVC deck,boston-ma,Boston,MA,33,43,,,washed yearly,Freeze–thaw,30–50 yrs,https://howitweathers.com/pvc-deck/boston-ma/
 wood-fence,Wood fence,seattle-wa,Seattle,WA,14,18,18,23,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/seattle-wa/
 wood-fence,Wood fence,portland-or,Portland,OR,13,17,17,23,untreated,Moisture & decay,15–20 yrs,https://howitweathers.com/wood-fence/portland-or/
 wood-fence,Wood fence,san-francisco-ca,San Francisco,CA,15,20,20,26,untreated,Sun & UV,15–20 yrs,https://howitweathers.com/wood-fence/san-francisco-ca/
@@ -249,3 +274,28 @@ cedar-siding,Cedar siding,minneapolis-mn,Minneapolis,MN,20,26,27,35,unstained,Fr
 cedar-siding,Cedar siding,buffalo-ny,Buffalo,NY,20,26,27,35,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/buffalo-ny/
 cedar-siding,Cedar siding,new-york-ny,New York,NY,20,25,27,34,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/new-york-ny/
 cedar-siding,Cedar siding,boston-ma,Boston,MA,20,26,27,35,unstained,Moisture & decay,20–40 yrs,https://howitweathers.com/cedar-siding/boston-ma/
+exterior-paint,Exterior paint,seattle-wa,Seattle,WA,5,7,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/seattle-wa/
+exterior-paint,Exterior paint,portland-or,Portland,OR,5,7,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/portland-or/
+exterior-paint,Exterior paint,san-francisco-ca,San Francisco,CA,5,6,,,never repainted,Salt air,3–7 yrs,https://howitweathers.com/exterior-paint/san-francisco-ca/
+exterior-paint,Exterior paint,los-angeles-ca,Los Angeles,CA,4,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/los-angeles-ca/
+exterior-paint,Exterior paint,san-diego-ca,San Diego,CA,4,6,,,never repainted,Salt air,3–7 yrs,https://howitweathers.com/exterior-paint/san-diego-ca/
+exterior-paint,Exterior paint,phoenix-az,Phoenix,AZ,4,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/phoenix-az/
+exterior-paint,Exterior paint,las-vegas-nv,Las Vegas,NV,5,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/las-vegas-nv/
+exterior-paint,Exterior paint,albuquerque-nm,Albuquerque,NM,4,5,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/albuquerque-nm/
+exterior-paint,Exterior paint,denver-co,Denver,CO,4,6,,,never repainted,Freeze–thaw,3–7 yrs,https://howitweathers.com/exterior-paint/denver-co/
+exterior-paint,Exterior paint,salt-lake-city-ut,Salt Lake City,UT,5,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/salt-lake-city-ut/
+exterior-paint,Exterior paint,dallas-tx,Dallas,TX,5,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/dallas-tx/
+exterior-paint,Exterior paint,austin-tx,Austin,TX,4,6,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/austin-tx/
+exterior-paint,Exterior paint,houston-tx,Houston,TX,4,5,,,never repainted,Sun & UV,3–7 yrs,https://howitweathers.com/exterior-paint/houston-tx/
+exterior-paint,Exterior paint,new-orleans-la,New Orleans,LA,4,5,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/new-orleans-la/
+exterior-paint,Exterior paint,mobile-al,Mobile,AL,4,5,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/mobile-al/
+exterior-paint,Exterior paint,miami-fl,Miami,FL,3,4,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/miami-fl/
+exterior-paint,Exterior paint,tampa-fl,Tampa,FL,3,4,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/tampa-fl/
+exterior-paint,Exterior paint,atlanta-ga,Atlanta,GA,4,6,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/atlanta-ga/
+exterior-paint,Exterior paint,charleston-sc,Charleston,SC,4,5,,,never repainted,Salt air,3–7 yrs,https://howitweathers.com/exterior-paint/charleston-sc/
+exterior-paint,Exterior paint,nashville-tn,Nashville,TN,5,6,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/nashville-tn/
+exterior-paint,Exterior paint,chicago-il,Chicago,IL,5,7,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/chicago-il/
+exterior-paint,Exterior paint,minneapolis-mn,Minneapolis,MN,5,7,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/minneapolis-mn/
+exterior-paint,Exterior paint,buffalo-ny,Buffalo,NY,5,7,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/buffalo-ny/
+exterior-paint,Exterior paint,new-york-ny,New York,NY,5,6,,,never repainted,Moisture & decay,3–7 yrs,https://howitweathers.com/exterior-paint/new-york-ny/
+exterior-paint,Exterior paint,boston-ma,Boston,MA,5,6,,,never repainted,Salt air,3–7 yrs,https://howitweathers.com/exterior-paint/boston-ma/
